@@ -3,9 +3,10 @@ Se la scuola non è presente nell'elenco di scuole che l'app presenta, è necess
 Così facendo si presenterà una pagina, con un spazio nel quale inserire il link alla **PAGINA DI LOGIN** del registro al quale si vuole accedere, una volta inserito premere continua.
 
 Una volta premuto il pulsante **CONTINUA**, se tutto va a buon fine, si potrà accedere al registro tramite il proprio Nome Utente e la propria Password. Inoltre, il link inserito verrà salvato su di un server remoto, da dove verrà verificato, e se valido verrà poi aggiunto all'elenco di scuole selezionabili dall'app.
-+
-+
-+
+{nbsp} +
+{nbsp} +
+{nbsp} +
+
 ###  **ATTENZIONE!**  
 Il link deve mandare and una pagina di login simile a quella sottostante:
 ![Example Page](https://github.com/GabrielTavernini/XFRegistro/blob/master/Registro/ExamplePage.png)
