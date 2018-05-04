@@ -5,6 +5,7 @@ Così facendo si presenterà una pagina, con un spazio nel quale inserire il lin
 Una volta premuto il pulsante **CONTINUA**, se tutto va a buon fine, si potrà accedere al registro tramite il proprio Nome Utente e la propria Password. Inoltre, il link inserito verrà salvato su di un server remoto, da dove verrà verificato, e se valido verrà poi aggiunto all'elenco di scuole selezionabili dall'app.
 <br/>
 <br/>
+<br/>
 ###  **ATTENZIONE!**  
 Il link deve mandare and una pagina di login simile a quella sottostante:
 ![Example Page](https://github.com/GabrielTavernini/XFRegistro/blob/master/Registro/ExamplePage.png)
