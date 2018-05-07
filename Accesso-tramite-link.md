@@ -7,5 +7,5 @@ Una volta premuto il pulsante **CONTINUA**, se tutto va a buon fine, si potrà a
 <br/>
 <br/>
 ###  **ATTENZIONE!**  
-Il link deve mandare and una pagina di login simile a quella sottostante:
+Il link deve mandare and una pagina di login di un registro **LAMPSchool**, ossia, una simile a quella sottostante (possono variare colori e testi):
 ![Example Page](https://github.com/GabrielTavernini/XFRegistro/blob/master/Registro/ExamplePage.png)
